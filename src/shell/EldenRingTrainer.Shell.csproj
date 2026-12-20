@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>EldenRingTrainer.Shell</RootNamespace>
+    <AssemblyName>EldenRingTrainer</AssemblyName>
+    <UseWPF>true</UseWPF>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\core\EldenRingTrainer.Core.csproj" />
+    <ProjectReference Include="..\..\src-native\EldenRingTrainer.Native.csproj" />
+  </ItemGroup>
+</Project>

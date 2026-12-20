@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.dll.config
+artifacts/
+logs/
+*.log
+trainer-profile.local.json
+/packages/
+runtimes/
+*.nupkg
+TestResults/
+.idea/
+*.swp
